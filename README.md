@@ -34,10 +34,6 @@
 
 - 😄 **Emoji Picker**  
   Send expressive messages using a built-in emoji selector.
-
-- 🔐 **User Authentication**  
-  Login & signup with Spring Security.
-
 ---
 
 ## 🧱 Tech Stack
@@ -51,7 +47,6 @@
 
 ### Backend
 - ☕ Spring Boot
-- 🔐 Spring Security
 - 🔄 STOMP + WebSocket + SockJS
 - 🍃 MongoDB (Spring Data)
 - 🤖 AI Chatbot (LLM-powered)
